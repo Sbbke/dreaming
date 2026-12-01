@@ -1,0 +1,25 @@
+baseline_config: ./src/dreaming/baseline.yaml   # data, classes and seed come from here
+checkpoint: null                          # null -> <baseline out_dir>/seed<baseline seed>/model.pt
+out_dir: runs/finetune_e40
+
+experiments:
+  A: [deer]
+  B: [wolf]
+  C: [deer, wolf]
+
+ks: [10,20,40]       # finetuning images per new class
+seeds: [0, 1, 2]          # which few-shot images are drawn (the baseline itself is fixed)
+
+folder_holdout: 0.2       # fraction of the wolf folder kept as a fixed test set; the rest is the few-shot pool
+
+train:
+  epochs: 40
+  batch_size: 16
+  log_every: 5
+
+optimizer:
+  name: adam
+  lr: 0.00005
+
+freeze_features: false    # true = only the MLP head is trained
+replay_per_class: 0       # 0 = finetune on new classes only (as specified); >0 mixes in this many known images per class

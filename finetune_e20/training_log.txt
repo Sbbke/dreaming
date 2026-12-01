@@ -1,0 +1,481 @@
+
+before: {'bird_acc': 0.554, 'cat_acc': 0.44, 'dog_acc': 0.496, 'frog_acc': 0.723, 'known_me
+an_acc': 0.553, 'kaggle_dog_acc': 0.417}
+
+=== A (deer)  k=10  seed=0 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k10] epoch    5  known_test_loss=3.6063  known_test_acc=0.5335  ft_train_loss=4.1798  ft
+_train_acc=0.1000  new_test_loss=4.5282  new_test_acc=0.0770
+[A_k10] epoch   10  known_test_loss=3.6806  known_test_acc=0.5165  ft_train_loss=2.7336  ft
+_train_acc=0.4000  new_test_loss=3.7687  new_test_acc=0.1540
+[A_k10] epoch   15  known_test_loss=3.8253  known_test_acc=0.4838  ft_train_loss=1.6143  ft
+_train_acc=0.6000  new_test_loss=3.1021  new_test_acc=0.2380
+[A_k10] epoch   20  known_test_loss=4.0533  known_test_acc=0.4522  ft_train_loss=0.8044  ft
+_train_acc=0.8000  new_test_loss=2.5870  new_test_acc=0.3170
+
+=== A (deer)  k=10  seed=1 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k10] epoch    5  known_test_loss=3.5413  known_test_acc=0.5425  ft_train_loss=4.5555  ft
+_train_acc=0.0000  new_test_loss=5.0477  new_test_acc=0.0530
+[A_k10] epoch   10  known_test_loss=3.6223  known_test_acc=0.5258  ft_train_loss=3.2570  ft
+_train_acc=0.1000  new_test_loss=4.2870  new_test_acc=0.1060
+[A_k10] epoch   15  known_test_loss=3.7652  known_test_acc=0.5000  ft_train_loss=2.1951  ft
+_train_acc=0.4000  new_test_loss=3.5999  new_test_acc=0.1760
+[A_k10] epoch   20  known_test_loss=3.9543  known_test_acc=0.4662  ft_train_loss=1.4364  ft
+_train_acc=0.5000  new_test_loss=2.9829  new_test_acc=0.2650
+
+=== A (deer)  k=10  seed=2 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k10] epoch    5  known_test_loss=3.6203  known_test_acc=0.5268  ft_train_loss=3.8712  ft
+_train_acc=0.1000  new_test_loss=4.2187  new_test_acc=0.0830
+[A_k10] epoch   10  known_test_loss=3.7814  known_test_acc=0.5080  ft_train_loss=2.2502  ft
+_train_acc=0.3000  new_test_loss=3.5500  new_test_acc=0.1520
+[A_k10] epoch   15  known_test_loss=4.0342  known_test_acc=0.4765  ft_train_loss=1.1779  ft
+_train_acc=0.5000  new_test_loss=2.9979  new_test_acc=0.2300
+[A_k10] epoch   20  known_test_loss=4.2943  known_test_acc=0.4452  ft_train_loss=0.5565  ft
+_train_acc=0.9000  new_test_loss=2.5198  new_test_acc=0.3120
+
+=== A (deer)  k=20  seed=0 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k20] epoch    5  known_test_loss=3.7336  known_test_acc=0.5182  ft_train_loss=3.2868  ft
+_train_acc=0.2500  new_test_loss=3.8984  new_test_acc=0.1460
+[A_k20] epoch   10  known_test_loss=4.0244  known_test_acc=0.4675  ft_train_loss=1.7192  ft
+_train_acc=0.5500  new_test_loss=2.7493  new_test_acc=0.2900
+[A_k20] epoch   15  known_test_loss=4.3919  known_test_acc=0.4037  ft_train_loss=0.8247  ft
+_train_acc=0.6500  new_test_loss=1.8802  new_test_acc=0.4550
+[A_k20] epoch   20  known_test_loss=4.8137  known_test_acc=0.3417  ft_train_loss=0.2969  ft
+_train_acc=0.9000  new_test_loss=1.3298  new_test_acc=0.5860
+
+=== A (deer)  k=20  seed=1 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k20] epoch    5  known_test_loss=3.5348  known_test_acc=0.5290  ft_train_loss=3.6711  ft
+_train_acc=0.1500  new_test_loss=4.3456  new_test_acc=0.1000
+[A_k20] epoch   10  known_test_loss=3.6943  known_test_acc=0.4848  ft_train_loss=2.0241  ft
+_train_acc=0.4000  new_test_loss=3.0944  new_test_acc=0.2360
+[A_k20] epoch   15  known_test_loss=4.0281  known_test_acc=0.4265  ft_train_loss=0.9624  ft
+_train_acc=0.6500  new_test_loss=2.1623  new_test_acc=0.3770
+[A_k20] epoch   20  known_test_loss=4.4405  known_test_acc=0.3640  ft_train_loss=0.4927  ft
+_train_acc=0.9000  new_test_loss=1.5626  new_test_acc=0.5160
+
+=== A (deer)  k=20  seed=2 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k20] epoch    5  known_test_loss=3.7213  known_test_acc=0.5080  ft_train_loss=2.7212  ft
+_train_acc=0.2500  new_test_loss=3.6385  new_test_acc=0.1570
+[A_k20] epoch   10  known_test_loss=4.0274  known_test_acc=0.4562  ft_train_loss=1.1876  ft
+_train_acc=0.6000  new_test_loss=2.5964  new_test_acc=0.3050
+[A_k20] epoch   15  known_test_loss=4.4390  known_test_acc=0.3950  ft_train_loss=0.4451  ft
+_train_acc=0.8500  new_test_loss=1.8628  new_test_acc=0.4470
+[A_k20] epoch   20  known_test_loss=4.8449  known_test_acc=0.3558  ft_train_loss=0.1572  ft
+_train_acc=0.9500  new_test_loss=1.4199  new_test_acc=0.5390
+
+=== A (deer)  k=40  seed=0 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k40] epoch    5  known_test_loss=3.8269  known_test_acc=0.4760  ft_train_loss=3.0206  ft
+_train_acc=0.2500  new_test_loss=2.9465  new_test_acc=0.2440
+[A_k40] epoch   10  known_test_loss=4.6583  known_test_acc=0.3620  ft_train_loss=1.1974  ft
+_train_acc=0.6250  new_test_loss=1.5016  new_test_acc=0.5290
+[A_k40] epoch   15  known_test_loss=5.7344  known_test_acc=0.2595  ft_train_loss=0.4667  ft
+_train_acc=0.8750  new_test_loss=0.8144  new_test_acc=0.7170
+[A_k40] epoch   20  known_test_loss=6.5798  known_test_acc=0.2008  ft_train_loss=0.2429  ft
+_train_acc=0.9250  new_test_loss=0.5250  new_test_acc=0.8050
+
+=== A (deer)  k=40  seed=1 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k40] epoch    5  known_test_loss=3.5929  known_test_acc=0.5072  ft_train_loss=3.1592  ft
+_train_acc=0.2000  new_test_loss=3.4797  new_test_acc=0.1730
+[A_k40] epoch   10  known_test_loss=4.1250  known_test_acc=0.4062  ft_train_loss=1.2208  ft
+_train_acc=0.5000  new_test_loss=1.8599  new_test_acc=0.4270
+[A_k40] epoch   15  known_test_loss=4.9686  known_test_acc=0.3075  ft_train_loss=0.4217  ft
+_train_acc=0.8500  new_test_loss=1.0205  new_test_acc=0.6660
+[A_k40] epoch   20  known_test_loss=5.7266  known_test_acc=0.2417  ft_train_loss=0.1602  ft
+_train_acc=0.9500  new_test_loss=0.6665  new_test_acc=0.7720
+
+=== A (deer)  k=40  seed=2 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[A_k40] epoch    5  known_test_loss=3.8904  known_test_acc=0.4793  ft_train_loss=2.2316  ft
+_train_acc=0.4750  new_test_loss=2.9144  new_test_acc=0.2400
+[A_k40] epoch   10  known_test_loss=4.5825  known_test_acc=0.3850  ft_train_loss=0.8510  ft
+_train_acc=0.7500  new_test_loss=1.6358  new_test_acc=0.5010
+[A_k40] epoch   15  known_test_loss=5.3622  known_test_acc=0.3063  ft_train_loss=0.3495  ft
+_train_acc=0.9000  new_test_loss=1.0246  new_test_acc=0.6590
+[A_k40] epoch   20  known_test_loss=5.9212  known_test_acc=0.2622  ft_train_loss=0.2045  ft
+_train_acc=0.9250  new_test_loss=0.7603  new_test_acc=0.7270
+
+=== B (wolf)  k=10  seed=0 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k10] epoch    5  known_test_loss=3.7454  known_test_acc=0.5345  ft_train_loss=3.5474  ft
+_train_acc=0.1000  new_test_loss=4.0685  new_test_acc=0.0833
+[B_k10] epoch   10  known_test_loss=3.9383  known_test_acc=0.5075  ft_train_loss=1.8914  ft
+_train_acc=0.4000  new_test_loss=2.9419  new_test_acc=0.2500
+[B_k10] epoch   15  known_test_loss=4.1820  known_test_acc=0.4735  ft_train_loss=0.7264  ft
+_train_acc=0.8000  new_test_loss=2.0801  new_test_acc=0.3333
+[B_k10] epoch   20  known_test_loss=4.4856  known_test_acc=0.4467  ft_train_loss=0.1926  ft
+_train_acc=0.9000  new_test_loss=1.5205  new_test_acc=0.5833
+
+=== B (wolf)  k=10  seed=1 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k10] epoch    5  known_test_loss=3.5576  known_test_acc=0.5400  ft_train_loss=2.3433  ft
+_train_acc=0.2000  new_test_loss=5.2671  new_test_acc=0.0833
+[B_k10] epoch   10  known_test_loss=3.6450  known_test_acc=0.5192  ft_train_loss=1.1987  ft
+_train_acc=0.6000  new_test_loss=4.4120  new_test_acc=0.1667
+[B_k10] epoch   15  known_test_loss=3.7980  known_test_acc=0.4945  ft_train_loss=0.4686  ft
+_train_acc=0.8000  new_test_loss=3.6955  new_test_acc=0.1667
+[B_k10] epoch   20  known_test_loss=3.9922  known_test_acc=0.4718  ft_train_loss=0.1458  ft
+_train_acc=1.0000  new_test_loss=3.1134  new_test_acc=0.2500
+
+=== B (wolf)  k=10  seed=2 ===
+finetune set: 10 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k10] epoch    5  known_test_loss=3.6506  known_test_acc=0.5275  ft_train_loss=1.9865  ft
+_train_acc=0.6000  new_test_loss=4.0691  new_test_acc=0.2500
+[B_k10] epoch   10  known_test_loss=3.7969  known_test_acc=0.5048  ft_train_loss=1.0498  ft
+_train_acc=0.7000  new_test_loss=3.1002  new_test_acc=0.2500
+[B_k10] epoch   15  known_test_loss=3.9938  known_test_acc=0.4793  ft_train_loss=0.4122  ft
+_train_acc=0.8000  new_test_loss=2.3689  new_test_acc=0.3333
+[B_k10] epoch   20  known_test_loss=4.2285  known_test_acc=0.4497  ft_train_loss=0.1118  ft
+_train_acc=1.0000  new_test_loss=1.8095  new_test_acc=0.3333
+
+=== B (wolf)  k=20  seed=0 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k20] epoch    5  known_test_loss=3.8290  known_test_acc=0.5105  ft_train_loss=2.5427  ft
+_train_acc=0.1500  new_test_loss=2.8324  new_test_acc=0.0833
+[B_k20] epoch   10  known_test_loss=4.2164  known_test_acc=0.4567  ft_train_loss=0.7498  ft
+_train_acc=0.7500  new_test_loss=1.5486  new_test_acc=0.6667
+[B_k20] epoch   15  known_test_loss=4.7440  known_test_acc=0.4055  ft_train_loss=0.1552  ft
+_train_acc=0.9500  new_test_loss=0.9580  new_test_acc=0.6667
+[B_k20] epoch   20  known_test_loss=5.1527  known_test_acc=0.3718  ft_train_loss=0.0475  ft
+_train_acc=1.0000  new_test_loss=0.7137  new_test_acc=0.6667
+
+=== B (wolf)  k=20  seed=1 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k20] epoch    5  known_test_loss=3.6127  known_test_acc=0.5310  ft_train_loss=2.7015  ft
+_train_acc=0.1000  new_test_loss=4.2592  new_test_acc=0.0833
+[B_k20] epoch   10  known_test_loss=3.7728  known_test_acc=0.4933  ft_train_loss=0.9945  ft
+_train_acc=0.6000  new_test_loss=2.8739  new_test_acc=0.3333
+[B_k20] epoch   15  known_test_loss=4.0371  known_test_acc=0.4507  ft_train_loss=0.2933  ft
+_train_acc=0.9000  new_test_loss=1.9616  new_test_acc=0.4167
+[B_k20] epoch   20  known_test_loss=4.3223  known_test_acc=0.4170  ft_train_loss=0.0936  ft
+_train_acc=1.0000  new_test_loss=1.4599  new_test_acc=0.5833
+
+=== B (wolf)  k=20  seed=2 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k20] epoch    5  known_test_loss=3.7675  known_test_acc=0.5120  ft_train_loss=2.6664  ft
+_train_acc=0.5000  new_test_loss=3.1447  new_test_acc=0.3333
+[B_k20] epoch   10  known_test_loss=4.2243  known_test_acc=0.4650  ft_train_loss=1.0717  ft
+_train_acc=0.5500  new_test_loss=1.9027  new_test_acc=0.4167
+[B_k20] epoch   15  known_test_loss=4.7659  known_test_acc=0.4118  ft_train_loss=0.3331  ft
+_train_acc=0.8500  new_test_loss=1.2179  new_test_acc=0.5000
+[B_k20] epoch   20  known_test_loss=5.1473  known_test_acc=0.3775  ft_train_loss=0.0968  ft
+_train_acc=0.9500  new_test_loss=0.8698  new_test_acc=0.6667
+
+=== B (wolf)  k=40  seed=0 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k40] epoch    5  known_test_loss=3.9474  known_test_acc=0.4748  ft_train_loss=1.4144  ft
+_train_acc=0.5000  new_test_loss=2.1113  new_test_acc=0.5000
+[B_k40] epoch   10  known_test_loss=4.7944  known_test_acc=0.3740  ft_train_loss=0.1640  ft
+_train_acc=0.9500  new_test_loss=0.7631  new_test_acc=0.6667
+[B_k40] epoch   15  known_test_loss=5.4345  known_test_acc=0.3240  ft_train_loss=0.0288  ft
+_train_acc=1.0000  new_test_loss=0.3877  new_test_acc=0.7500
+[B_k40] epoch   20  known_test_loss=5.7180  known_test_acc=0.3010  ft_train_loss=0.0134  ft
+_train_acc=1.0000  new_test_loss=0.2939  new_test_acc=0.8333
+
+=== B (wolf)  k=40  seed=1 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k40] epoch    5  known_test_loss=3.7522  known_test_acc=0.5060  ft_train_loss=2.0467  ft
+_train_acc=0.4000  new_test_loss=2.9906  new_test_acc=0.2500
+[B_k40] epoch   10  known_test_loss=4.3113  known_test_acc=0.4305  ft_train_loss=0.4109  ft
+_train_acc=0.8250  new_test_loss=1.2731  new_test_acc=0.6667
+[B_k40] epoch   15  known_test_loss=4.8667  known_test_acc=0.3630  ft_train_loss=0.0653  ft
+_train_acc=0.9750  new_test_loss=0.6519  new_test_acc=0.6667
+[B_k40] epoch   20  known_test_loss=5.1584  known_test_acc=0.3340  ft_train_loss=0.0248  ft
+_train_acc=1.0000  new_test_loss=0.4654  new_test_acc=0.7500
+
+=== B (wolf)  k=40  seed=2 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[B_k40] epoch    5  known_test_loss=4.0005  known_test_acc=0.4770  ft_train_loss=1.5665  ft
+_train_acc=0.4750  new_test_loss=2.2638  new_test_acc=0.3333
+[B_k40] epoch   10  known_test_loss=4.8145  known_test_acc=0.3952  ft_train_loss=0.2483  ft
+_train_acc=0.8750  new_test_loss=0.9882  new_test_acc=0.6667
+[B_k40] epoch   15  known_test_loss=5.4528  known_test_acc=0.3352  ft_train_loss=0.0392  ft
+_train_acc=1.0000  new_test_loss=0.5385  new_test_acc=0.6667
+[B_k40] epoch   20  known_test_loss=5.7548  known_test_acc=0.3157  ft_train_loss=0.0164  ft
+_train_acc=1.0000  new_test_loss=0.3940  new_test_acc=0.6667
+
+=== C (deer+wolf)  k=10  seed=0 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k10] epoch    5  known_test_loss=3.7137  known_test_acc=0.5337  ft_train_loss=4.6515  ft
+_train_acc=0.1500  new_test_loss=4.5330  new_test_acc=0.0909
+[C_k10] epoch   10  known_test_loss=3.8549  known_test_acc=0.5055  ft_train_loss=3.0515  ft
+_train_acc=0.3000  new_test_loss=3.7983  new_test_acc=0.1670
+[C_k10] epoch   15  known_test_loss=4.0237  known_test_acc=0.4723  ft_train_loss=1.9076  ft
+_train_acc=0.3000  new_test_loss=3.2099  new_test_acc=0.2243
+[C_k10] epoch   20  known_test_loss=4.2254  known_test_acc=0.4340  ft_train_loss=1.1887  ft
+_train_acc=0.6000  new_test_loss=2.7787  new_test_acc=0.2717
+
+=== C (deer+wolf)  k=10  seed=1 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k10] epoch    5  known_test_loss=3.6713  known_test_acc=0.5168  ft_train_loss=3.0286  ft
+_train_acc=0.2000  new_test_loss=5.0555  new_test_acc=0.0208
+[C_k10] epoch   10  known_test_loss=3.8769  known_test_acc=0.4778  ft_train_loss=1.9523  ft
+_train_acc=0.3500  new_test_loss=4.3229  new_test_acc=0.0395
+[C_k10] epoch   15  known_test_loss=4.1729  known_test_acc=0.4375  ft_train_loss=1.2903  ft
+_train_acc=0.4500  new_test_loss=3.6963  new_test_acc=0.0583
+[C_k10] epoch   20  known_test_loss=4.4507  known_test_acc=0.4002  ft_train_loss=0.9373  ft
+_train_acc=0.6500  new_test_loss=3.1837  new_test_acc=0.0958
+
+=== C (deer+wolf)  k=10  seed=2 ===
+finetune set: 20 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k10] epoch    5  known_test_loss=3.6040  known_test_acc=0.5252  ft_train_loss=3.4454  ft
+_train_acc=0.1000  new_test_loss=4.0385  new_test_acc=0.1038
+[C_k10] epoch   10  known_test_loss=3.7137  known_test_acc=0.4995  ft_train_loss=2.0857  ft
+_train_acc=0.2500  new_test_loss=3.3049  new_test_acc=0.1759
+[C_k10] epoch   15  known_test_loss=3.9021  known_test_acc=0.4688  ft_train_loss=1.2116  ft
+_train_acc=0.6000  new_test_loss=2.8131  new_test_acc=0.2460
+[C_k10] epoch   20  known_test_loss=4.1334  known_test_acc=0.4365  ft_train_loss=0.7030  ft
+_train_acc=0.8500  new_test_loss=2.4970  new_test_acc=0.2609
+
+=== C (deer+wolf)  k=20  seed=0 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k20] epoch    5  known_test_loss=3.7472  known_test_acc=0.5108  ft_train_loss=3.6429  ft
+_train_acc=0.1750  new_test_loss=3.7894  new_test_acc=0.1591
+[C_k20] epoch   10  known_test_loss=4.0784  known_test_acc=0.4485  ft_train_loss=1.8177  ft
+_train_acc=0.3250  new_test_loss=2.7513  new_test_acc=0.2698
+[C_k20] epoch   15  known_test_loss=4.5219  known_test_acc=0.3860  ft_train_loss=0.9633  ft
+_train_acc=0.5750  new_test_loss=2.1985  new_test_acc=0.3300
+[C_k20] epoch   20  known_test_loss=4.9414  known_test_acc=0.3382  ft_train_loss=0.5864  ft
+_train_acc=0.7500  new_test_loss=1.8516  new_test_acc=0.3686
+
+=== C (deer+wolf)  k=20  seed=1 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k20] epoch    5  known_test_loss=3.6968  known_test_acc=0.5012  ft_train_loss=2.6361  ft
+_train_acc=0.2250  new_test_loss=4.3170  new_test_acc=0.0336
+[C_k20] epoch   10  known_test_loss=4.0894  known_test_acc=0.4305  ft_train_loss=1.3063  ft
+_train_acc=0.5000  new_test_loss=3.1089  new_test_acc=0.1166
+[C_k20] epoch   15  known_test_loss=4.5888  known_test_acc=0.3705  ft_train_loss=0.7703  ft
+_train_acc=0.7000  new_test_loss=2.3204  new_test_acc=0.2668
+[C_k20] epoch   20  known_test_loss=5.0111  known_test_acc=0.3292  ft_train_loss=0.5483  ft
+_train_acc=0.8500  new_test_loss=1.9104  new_test_acc=0.3686
+
+=== C (deer+wolf)  k=20  seed=2 ===
+finetune set: 40 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k20] epoch    5  known_test_loss=3.6302  known_test_acc=0.5078  ft_train_loss=3.3733  ft
+_train_acc=0.1750  new_test_loss=3.5495  new_test_acc=0.1482
+[C_k20] epoch   10  known_test_loss=3.9227  known_test_acc=0.4492  ft_train_loss=1.6571  ft
+_train_acc=0.3750  new_test_loss=2.5776  new_test_acc=0.2668
+[C_k20] epoch   15  known_test_loss=4.4026  known_test_acc=0.3842  ft_train_loss=0.8091  ft
+_train_acc=0.8250  new_test_loss=2.0588  new_test_acc=0.3162
+[C_k20] epoch   20  known_test_loss=4.8481  known_test_acc=0.3342  ft_train_loss=0.5003  ft
+_train_acc=0.8750  new_test_loss=1.8019  new_test_acc=0.3172
+
+=== C (deer+wolf)  k=40  seed=0 ===
+finetune set: 80 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k40] epoch    5  known_test_loss=3.8517  known_test_acc=0.4587  ft_train_loss=2.7384  ft
+_train_acc=0.2000  new_test_loss=2.8172  new_test_acc=0.2579
+[C_k40] epoch   10  known_test_loss=4.7737  known_test_acc=0.3463  ft_train_loss=1.1321  ft
+_train_acc=0.5500  new_test_loss=1.8270  new_test_acc=0.3300
+[C_k40] epoch   15  known_test_loss=5.7127  known_test_acc=0.2510  ft_train_loss=0.6666  ft
+_train_acc=0.7500  new_test_loss=1.3118  new_test_acc=0.4338
+[C_k40] epoch   20  known_test_loss=6.3230  known_test_acc=0.2122  ft_train_loss=0.4812  ft
+_train_acc=0.8625  new_test_loss=1.0805  new_test_acc=0.5296
+
+=== C (deer+wolf)  k=40  seed=1 ===
+finetune set: 80 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k40] epoch    5  known_test_loss=3.9997  known_test_acc=0.4440  ft_train_loss=2.0041  ft
+_train_acc=0.3750  new_test_loss=3.4415  new_test_acc=0.0623
+[C_k40] epoch   10  known_test_loss=4.9417  known_test_acc=0.3262  ft_train_loss=0.8658  ft
+_train_acc=0.5875  new_test_loss=1.9361  new_test_acc=0.2826
+[C_k40] epoch   15  known_test_loss=5.7456  known_test_acc=0.2527  ft_train_loss=0.5386  ft
+_train_acc=0.8500  new_test_loss=1.3704  new_test_acc=0.4516
+[C_k40] epoch   20  known_test_loss=6.3021  known_test_acc=0.2205  ft_train_loss=0.3848  ft
+_train_acc=0.9000  new_test_loss=1.1884  new_test_acc=0.4931
+
+=== C (deer+wolf)  k=40  seed=2 ===
+finetune set: 80 images, disjoint from all eval/control sets ['known_test', 'deer', 'wolf',
+ 'kaggle_dog', 'horse', 'non_animal']
+[C_k40] epoch    5  known_test_loss=3.7935  known_test_acc=0.4677  ft_train_loss=2.3615  ft
+_train_acc=0.2625  new_test_loss=2.7928  new_test_acc=0.2441
+[C_k40] epoch   10  known_test_loss=4.5877  known_test_acc=0.3588  ft_train_loss=0.9669  ft
+_train_acc=0.7250  new_test_loss=1.8154  new_test_acc=0.3172
+[C_k40] epoch   15  known_test_loss=5.3508  known_test_acc=0.2810  ft_train_loss=0.5709  ft
+_train_acc=0.8250  new_test_loss=1.3319  new_test_acc=0.4585
+[C_k40] epoch   20  known_test_loss=5.8500  known_test_acc=0.2412  ft_train_loss=0.4193  ft
+_train_acc=0.8875  new_test_loss=1.1108  new_test_acc=0.5326
+
+===== k=10 per new class (mean over seeds [0, 1, 2]) =====
+metric                  before       A       B       C
+bird_acc                 0.554   0.437   0.575   0.479
+cat_acc                  0.440   0.471   0.272   0.338
+dog_acc                  0.496   0.459   0.374   0.393
+frog_acc                 0.723   0.451   0.604   0.485
+kaggle_dog_acc           0.417   0.367   0.206   0.250
+deer_acc                     -   0.298       -   0.209
+wolf_acc                     -       -   0.389   0.222
+horse_as_bird            0.282   0.153   0.307   0.201
+horse_as_cat             0.285   0.301   0.145   0.208
+horse_as_dog             0.289   0.250   0.156   0.175
+horse_as_frog            0.144   0.049   0.099   0.063
+horse_as_deer                -   0.247       -   0.176
+horse_as_wolf                -       -   0.293   0.177
+wolf_as_dog              0.500   0.444   0.306   0.333
+dog_as_wolf                  -       -   0.226   0.144
+kaggle_dog_as_wolf           -       -   0.272   0.183
+bird_conf                0.924   0.844   0.882   0.790
+cat_conf                 0.905   0.853   0.841   0.756
+dog_conf                 0.921   0.872   0.863   0.795
+frog_conf                0.942   0.851   0.884   0.778
+bird_p_true              0.547   0.420   0.561   0.453
+cat_p_true               0.438   0.454   0.271   0.323
+dog_p_true               0.498   0.459   0.371   0.377
+frog_p_true              0.718   0.446   0.594   0.465
+known_mean_conf          0.923   0.855   0.867   0.779
+kaggle_dog_p_true        0.394   0.350   0.216   0.231
+deer_p_true                  -   0.295       -   0.216
+wolf_p_true                  -       -   0.400   0.262
+known_mean_acc_masked    0.553   0.535   0.540   0.540
+known_to_new             0.000   0.212   0.227   0.296
+non_animal_conf          0.932   0.860   0.877   0.787
+
+===== k=20 per new class (mean over seeds [0, 1, 2]) =====
+metric                  before       A       B       C
+bird_acc                 0.554   0.319   0.566   0.394
+cat_acc                  0.440   0.283   0.141   0.168
+dog_acc                  0.496   0.405   0.290   0.337
+frog_acc                 0.723   0.408   0.558   0.436
+kaggle_dog_acc           0.417   0.272   0.122   0.156
+deer_acc                     -   0.547       -   0.350
+wolf_acc                     -       -   0.639   0.444
+horse_as_bird            0.282   0.092   0.289   0.137
+horse_as_cat             0.285   0.154   0.068   0.083
+horse_as_dog             0.289   0.189   0.094   0.131
+horse_as_frog            0.144   0.041   0.073   0.052
+horse_as_deer                -   0.524       -   0.239
+horse_as_wolf                -       -   0.476   0.357
+wolf_as_dog              0.500   0.278   0.194   0.222
+dog_as_wolf                  -       -   0.417   0.322
+kaggle_dog_as_wolf           -       -   0.422   0.356
+bird_conf                0.924   0.840   0.881   0.728
+cat_conf                 0.905   0.849   0.850   0.694
+dog_conf                 0.921   0.868   0.860   0.734
+frog_conf                0.942   0.871   0.888   0.745
+bird_p_true              0.547   0.318   0.551   0.364
+cat_p_true               0.438   0.288   0.145   0.160
+dog_p_true               0.498   0.404   0.292   0.320
+frog_p_true              0.718   0.409   0.551   0.418
+known_mean_conf          0.923   0.857   0.870   0.725
+kaggle_dog_p_true        0.394   0.274   0.133   0.156
+deer_p_true                  -   0.526       -   0.320
+wolf_p_true                  -       -   0.617   0.414
+known_mean_acc_masked    0.553   0.539   0.532   0.541
+known_to_new             0.000   0.432   0.384   0.492
+non_animal_conf          0.932   0.855   0.879   0.713
+
+===== k=40 per new class (mean over seeds [0, 1, 2]) =====
+metric                  before       A       B       C
+bird_acc                 0.554   0.164   0.507   0.223
+cat_acc                  0.440   0.127   0.088   0.094
+dog_acc                  0.496   0.343   0.239   0.267
+frog_acc                 0.723   0.305   0.434   0.315
+kaggle_dog_acc           0.417   0.206   0.111   0.133
+deer_acc                     -   0.768       -   0.517
+wolf_acc                     -       -   0.750   0.639
+horse_as_bird            0.282   0.030   0.216   0.055
+horse_as_cat             0.285   0.063   0.048   0.050
+horse_as_dog             0.289   0.118   0.064   0.083
+horse_as_frog            0.144   0.021   0.041   0.025
+horse_as_deer                -   0.768       -   0.425
+horse_as_wolf                -       -   0.631   0.361
+wolf_as_dog              0.500   0.250   0.167   0.139
+dog_as_wolf                  -       -   0.565   0.402
+kaggle_dog_as_wolf           -       -   0.533   0.383
+bird_conf                0.924   0.863   0.880   0.675
+cat_conf                 0.905   0.882   0.881   0.674
+dog_conf                 0.921   0.882   0.882   0.714
+frog_conf                0.942   0.902   0.896   0.714
+bird_p_true              0.547   0.173   0.492   0.208
+cat_p_true               0.438   0.142   0.099   0.095
+dog_p_true               0.498   0.344   0.246   0.262
+frog_p_true              0.718   0.312   0.433   0.299
+known_mean_conf          0.923   0.882   0.885   0.694
+kaggle_dog_p_true        0.394   0.208   0.110   0.129
+deer_p_true                  -   0.735       -   0.448
+wolf_p_true                  -       -   0.775   0.561
+known_mean_acc_masked    0.553   0.532   0.536   0.534
+known_to_new             0.000   0.648   0.533   0.678
+non_animal_conf          0.932   0.895   0.893   0.679
+
+===== known classes: change after finetuning (after - before, mean over seeds) =====
+d_conf = mean max-prob, d_ptrue = mean prob of the correct class;  OVERCONFIDENT = conf up,
+ acc down
+exp k class          d_acc  d_conf  d_ptrue  flag
+A k=10 bird         -0.117  -0.080   -0.126  
+A k=10 cat          +0.031  -0.053   +0.015  
+A k=10 dog          -0.037  -0.048   -0.039  
+A k=10 frog         -0.272  -0.091   -0.272  
+A k=10 known_mean   -0.099  -0.068   -0.106  
+B k=10 bird         +0.021  -0.041   +0.015  
+B k=10 cat          -0.168  -0.065   -0.167  
+B k=10 dog          -0.122  -0.057   -0.127  
+B k=10 frog         -0.119  -0.058   -0.124  
+B k=10 known_mean   -0.097  -0.055   -0.101  
+C k=10 bird         -0.075  -0.134   -0.093  
+C k=10 cat          -0.102  -0.150   -0.116  
+C k=10 dog          -0.103  -0.126   -0.120  
+C k=10 frog         -0.238  -0.164   -0.254  
+C k=10 known_mean   -0.130  -0.143   -0.146  
+A k=20 bird         -0.235  -0.084   -0.229  
+A k=20 cat          -0.157  -0.056   -0.151  
+A k=20 dog          -0.091  -0.053   -0.094  
+A k=20 frog         -0.315  -0.071   -0.310  
+A k=20 known_mean   -0.199  -0.066   -0.196  
+B k=20 bird         +0.012  -0.043   +0.005  
+B k=20 cat          -0.299  -0.055   -0.293  
+B k=20 dog          -0.206  -0.061   -0.206  
+B k=20 frog         -0.165  -0.054   -0.167  
+B k=20 known_mean   -0.165  -0.053   -0.165  
+C k=20 bird         -0.160  -0.196   -0.182  
+C k=20 cat          -0.272  -0.212   -0.279  
+C k=20 dog          -0.159  -0.187   -0.178  
+C k=20 frog         -0.287  -0.197   -0.300  
+C k=20 known_mean   -0.219  -0.198   -0.235  
+A k=40 bird         -0.390  -0.061   -0.374  
+A k=40 cat          -0.313  -0.023   -0.296  
+A k=40 dog          -0.153  -0.039   -0.154  
+A k=40 frog         -0.418  -0.040   -0.406  
+A k=40 known_mean   -0.318  -0.041   -0.308  
+B k=40 bird         -0.047  -0.044   -0.055  
+B k=40 cat          -0.352  -0.024   -0.339  
+B k=40 dog          -0.257  -0.039   -0.252  
+B k=40 frog         -0.289  -0.046   -0.286  
+B k=40 known_mean   -0.236  -0.038   -0.233  
+C k=40 bird         -0.331  -0.249   -0.339  
+C k=40 cat          -0.346  -0.231   -0.344  
+C k=40 dog          -0.229  -0.207   -0.236  
+C k=40 frog         -0.408  -0.228   -0.420  
+C k=40 known_mean   -0.329  -0.229   -0.335  
+
+

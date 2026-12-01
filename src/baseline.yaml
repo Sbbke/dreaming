@@ -1,0 +1,43 @@
+seed: 0
+device: auto
+out_dir: runs/baseline
+
+data:
+  name: cifar10
+  root: data
+  train_size: 2500        # total over all 10 classes -> 250/class before class filtering
+  val_size: 5000
+
+# CIFAR-10 class ids: 0 airplane, 1 automobile, 2 bird, 3 cat, 4 deer,
+# 5 dog, 6 frog, 7 horse, 8 ship, 9 truck
+classes:
+  known: [2, 3, 5, 6]     # bird, cat, dog, frog  -> what the model is trained on
+  targets:                # unseen now, finetuned on separately later
+    deer:                 # far from the known classes (CIFAR-10 class 4)
+      source: cifar
+      ids: [4]
+    wolf:                 # close to dog; downloaded from Kaggle (Animal Image Dataset, 90 animals)
+      source: kaggle
+      name: wolf          # -> data/animals/wolf
+  probe: [7]              # horse -> never finetuned; used to measure confidence on other unseen animals
+  non_animal: [0, 1, 8, 9]
+  controls:               # known-class photos from the SAME source as wolf: isolates domain shift
+    kaggle_dog:           # (CIFAR-style 32x32 vs. web photos). Evaluated only, never trained on:
+      class: dog          # finetune.py asserts no overlap with the training images every run
+      source: kaggle
+      name: dog           # -> data/animals/dog
+
+model:
+  arch: small_cnn
+  width: 64
+  hidden: 512
+  dropout: 0.0            # no regularization on purpose: we want to overfit
+
+optimizer:
+  name: adam
+  lr: 0.001
+
+train:
+  epochs: 60
+  batch_size: 64
+  log_every: 5
